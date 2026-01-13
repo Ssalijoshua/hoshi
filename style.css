@@ -1,0 +1,71 @@
+/* ========== SIMPLE IMAGE SLIDER ========== */
+
+/* Basic page styling */
+body {
+  background-color: #333;
+  text-align: center;
+  padding: 50px;
+}
+
+/* Title above the slider */
+.slider-title {
+  color: white;
+  margin-bottom: 20px;
+}
+
+/* The container that shows one image at a time */
+.slider-container {
+  width: 600px;
+  height: 400px;
+  margin: 0 auto;          /* Center the slider */
+  overflow: hidden;        /* Hide images outside the box */
+  border: 3px solid white;
+  border-radius: 10px;
+}
+
+/* The row of all images side by side */
+.slider {
+  display: flex;           /* Put images in a row */
+  width: 4200px;           /* 600px x 7 images = 4200px */
+  animation: slide 14s infinite;  /* Slide animation runs forever */
+}
+
+/* Each image in the slider */
+.slider img {
+  width: 600px;
+  height: 400px;
+  object-fit: cover;       /* Make image fill the space nicely */
+}
+
+/* The sliding animation */
+@keyframes slide {
+  0%   { transform: translateX(0); }
+  12%  { transform: translateX(0); }
+  14%  { transform: translateX(-600px); }
+  26%  { transform: translateX(-600px); }
+  28%  { transform: translateX(-1200px); }
+  40%  { transform: translateX(-1200px); }
+  42%  { transform: translateX(-1800px); }
+  54%  { transform: translateX(-1800px); }
+  56%  { transform: translateX(-2400px); }
+  68%  { transform: translateX(-2400px); }
+  70%  { transform: translateX(-3000px); }
+  82%  { transform: translateX(-3000px); }
+  84%  { transform: translateX(-3600px); }
+  98%  { transform: translateX(-3600px); }
+  100% { transform: translateX(0); }
+}
+
+/* Navigation dots below slider */
+.slider-dots {
+  margin-top: 15px;
+}
+
+.dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin: 0 5px;
+  background-color: white;
+  border-radius: 50%;      /* Make it a circle */
+}

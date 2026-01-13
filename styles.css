@@ -1,0 +1,12 @@
+*{
+    margin: 20px;
+    padding: 20px;
+    background-color: #ffffff;
+}
+
+body {
+    font-family: Arial, sans-serif; /* font-family = sets the font type */
+    background-color: #ffffff;      /* background-color = light gray background */
+    color: #b90101;                    /* color = dark gray text color */              
+    padding: 20px;                  /* padding = space inside the body */
+}
